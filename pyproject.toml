@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantforge"
+version = "0.1.0"
+description = "Tick-Level Order Book Reconstruction and Adverse Selection Engine"
+requires-python = ">=3.13"
+
+[tool.setuptools.packages.find]
+where = ["python"]
